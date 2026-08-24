@@ -79,6 +79,7 @@ def enrich_message(subject, body):
     nseverity = 0
     severity = ''
     trigger_name = ''
+    status = ''
     commenting = False
     # Scan the body of the alert, line by line. Each line should start with
     # with a tag, then two colons (::), then the value for that tag.
